@@ -33,7 +33,7 @@
 *** Книги
   - Виленкин. Комбинаторика.
 *** Links
-  - [[khanacademy][http://www.khanacademy.org/]]
+  - [[http://www.khanacademy.org/][khanacademy]]
 
 ** Programming
 *** Хорошие курсы
