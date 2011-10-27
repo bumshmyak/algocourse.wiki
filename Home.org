@@ -37,7 +37,7 @@
 
 ** Programming
 *** Хорошие курсы
- - [[http://www.youtube.com/user/StanfordUniversity?blend=1&ob=4#p/c/9D558D49CA734A02][Stanford Programming]]
+ - [[http://www.youtube.com/watch?v=Ps8jOj7diA0&feature=channel_video_title][Stanford Programming]]
 *** References
   - [[http://cplusplus.com/][C++ reference]]
 
