@@ -10,6 +10,9 @@
  - C++: tips & tricks, stl containers
 
 * Материалы
+
+Пока выложил то, что сразу пришло в голову, этот раздел(как и все вики) будет постепенно пополняться.
+
 ** Algorithms and data structures
 *** Хорошие курсы
    - [[http://shad.yandex.ru/program/algorithms1.xml][ШАД, Алгоритмы и структы данных(нет в сети)]]
