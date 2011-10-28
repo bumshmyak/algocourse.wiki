@@ -9,6 +9,6 @@
  - Решение простых задач с informatics.mccme.ru
  - C++: tips & tricks, stl containers
 
-
-
+Дополнительная информация
+[[][Материалы]]
  
