@@ -45,10 +45,15 @@
 *** Хорошие курсы
 - [[http://train.usaco.org/usacogate][USACO TRAINING PROGRAM]]
 
+*** Статьи
+
+
 *** Links
 - [[http://snarknews.info][snarknews]]
 - [[http://codeforces.ru][codeforces]]
 - [[http://topcoder.com/tc][topcoder]]
 - [[http://informatics.mccme.ru][informatics.mccme.ru]]
+- [[http://acm.timus.ru/ ][http://acm.timus.ru/]]
+- [[https://www.spoj.pl/][https://www.spoj.pl/]]
 
  
