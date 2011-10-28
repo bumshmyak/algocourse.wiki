@@ -1,0 +1,46 @@
+* Материалы
+
+Пока выложил то, что сразу пришло в голову, этот раздел(как и все вики) будет постепенно пополняться.
+
+** Algorithms and data structures
+*** Хорошие курсы
+   - [[http://shad.yandex.ru/program/algorithms1.xml][ШАД, Алгоритмы и структы данных(нет в сети)]]
+   - [[http://informatics.mccme.ru/moodle/course/view.php?id=68][Е. В. Андреева. Программирование — это так просто, программирование — это так сложно.]]
+   - [[http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-introduction-to-algorithms-sma-5503-fall-2005/][MIT Algorithms and Data Structures lections]]
+   - [[http://code.google.com/edu/algorithms/index.html][Princeton and Stanford lections]]
+
+*** Книги
+   - [[http://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC%D1%8B:_%D0%BF%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B8_%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7][Алгоритмы: построение и анализ]]
+
+    Это основной и очень хороший учебник по алгоритмам. Должен стать настольной книгой. Доступен в сети. На русском нужно второе издание. На английском - третье.
+
+*** Links
+  - [[http://rain.ifmo.ru/cat/view.php/aboutus/vis-authors][визуализация алгоритмов]]
+  - [[http://www.sorting-algorithms.com/][визуализация сортировок]]
+
+** Math
+*** Книги
+  - Виленкин. Комбинаторика.
+*** Links
+  - [[http://www.khanacademy.org/][khanacademy]]
+
+** Programming
+*** Хорошие курсы
+ - [[http://www.youtube.com/watch?v=Ps8jOj7diA0&feature=channel_video_title][Stanford Programming Paradigms course]]
+*** References
+  - [[http://cplusplus.com/][C++ reference]]
+
+** Olympiad specific
+*** Хорошие курсы
+- [[http://train.usaco.org/usacogate][USACO TRAINING PROGRAM]]
+
+*** Статьи
+
+
+*** Links
+- [[http://snarknews.info][snarknews]]
+- [[http://codeforces.ru][codeforces]]
+- [[http://topcoder.com/tc][topcoder]]
+- [[http://informatics.mccme.ru][informatics.mccme.ru]]
+- [[http://acm.timus.ru/ ][http://acm.timus.ru/]]
+- [[https://www.spoj.pl/][https://www.spoj.pl/]]
