@@ -4,7 +4,7 @@
 
 ** Algorithms and data structures
 *** Хорошие курсы
-   - [[http://shad.yandex.ru/program/algorithms1.xml][ШАД, Алгоритмы и структы данных(нет в сети)]]
+   - [[http://olymp.mephi.ru/main/][Тренировки на olymp.mephi.ru]]
    - [[http://informatics.mccme.ru/moodle/course/view.php?id=68][Е. В. Андреева. Программирование — это так просто, программирование — это так сложно.]]
    - [[http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-introduction-to-algorithms-sma-5503-fall-2005/][MIT Algorithms and Data Structures lections]]
    - [[http://code.google.com/edu/algorithms/index.html][Princeton and Stanford lections]]
