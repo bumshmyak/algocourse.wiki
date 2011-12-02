@@ -43,16 +43,6 @@
   - От C к C++, используем классы
   - Конструкторы и деструкторы
   - Шаблоны и перегрузка операторов
-  - Основы STL: [[http://cplusplus.com/reference/std/utility/pair/][pair]], [[http://cplusplus.com/reference/stl/vector/][vector]], [[http://cplusplus.com/reference/stl/stack/][stack]], [[http://cplusplus.com/reference/stl/queue/][queue]], [[http://cplusplus.com/reference/stl/deque/][deque]]
-  - Анализ учетных стоимостей для vector
-  - Стек с поддержкой максимума
-  - Очередь это два стека
-  - Очередь с поддержкой максимума
-  - [[https://github.com/bumshmyak/algocourse/tree/master/5][Код всех примеров]]
-  - Семинар: [[http://olymp.mephi.ru/cgi-bin/register?contest_id=1027][Регистрация и вход в контест]]
-  - Ссылки:
-    - [[http://informatics.mccme.ru/moodle/mod/book/view.php?id=492][Хорошее введение в STL на русском]]
-    - [[http://e-maxx.ru/algo/stacks_for_minima][Очередь с поддержкой минимума]]
 
 ** Домашние задания
  - [[https://github.com/bumshmyak/algocourse/wiki/%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B5%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-1][Домашнее задание 1(Работа с git)]]
