@@ -45,6 +45,7 @@
   - Шаблоны и перегрузка операторов
   - [[http://cplusplus.com/reference/stl/vector/][std::vector]]
   - [[https://github.com/bumshmyak/algocourse/tree/master/5][Код примеров]]
+  - [[http://habrahabr.ru/blogs/crazydev/41561/][Боярский диалект]]
 
 *** Занятие 6, 9 декабря
    - Анализ учетных стоимостей
@@ -52,6 +53,7 @@
    - Стек с поддержкой максимума
    - Очередь это два стека
    - Очередь с поддержкой максимума
+   - [[https://github.com/bumshmyak/algocourse/tree/master/6][Код примеров]]
    - [[http://olymp.mephi.ru/cgi-bin/register?contest_id=1027][Семинар]]
    - Ссылки:
      - [[http://e-maxx.ru/algo/stacks_for_minima][Очередь с поддержкой минимума]]
