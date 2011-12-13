@@ -23,7 +23,7 @@
  
 *** Занятие 3, 18 ноября
  - [[http://algocourse.wikia.com/wiki/Pascal_vs_C%2B%2B][От Pascal к С++]](+кнопка разворота в 3-м столбце)
- - [[http://narod.ru/disk/31738697001/3.zip.html][Исходные тексты примеров]]
+ - [[https://github.com/bumshmyak/algocourse/tree/master/3][Код примеров]]
  - Дополнительные материалы:
    - [[http://en.cppreference.com/w/cpp][справочник по С++]]
    - [[http://hyperpolyglot.org/][Сравнение языков]]
