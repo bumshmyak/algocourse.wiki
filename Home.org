@@ -1,6 +1,6 @@
 Алгоритмы, олимпиады и все остальное
 
-Занятия проходят по пятницам c 16.00 по 18.00 в В416
+Занятия проходят по пятницам c 16.30 по 19.00 в Г-405
 
 Цель курса: подготовить к участию в олимпиадах типа [[http://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%B0%D0%B4%D0%B0_%D0%BF%D0%BE_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E][ACM ICPC]], [[http://codeforces.ru/help#q1][codeforces]], [[http://apps.topcoder.com/wiki/display/tc/Algorithm+Overview][topcoder]]
 
@@ -67,7 +67,23 @@
    - [[https://github.com/bumshmyak/algocourse/tree/master/7][Код примеров]]
    - [[http://codeforces.ru/contest/137][Контест с codeforces для семинара]]
 
-** Домашние задания
+*** Занятие 8, 17 февраля
+  - комбинаторика
+  - перебор
+  - работа с битами
+  - [[https://github.com/bumshmyak/algocourse/tree/master/8][Код примеров]]
+  - Задачи для семинара и ДЗ:
+     - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=211#1][Перечисление объектов]]
+     - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=250#1][Работа с битами]]
+     - [[http://www.spoj.pl/problems/NGM2/][Комбинаторика 1]]
+     - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=1718&chapterid=2762#1][Комбинаторика 2]]
+  - Дополнительные материалы:
+     - Н. Я. Виленкин. Комбинаторика.
+     - [[http://community.topcoder.com/tc?module=Static&d1=tutorials&d2=bitManipulation][Работа с битами]]
+     - Генри Уоррен. Алгоритмические трюки для программистов(очень много про работу с битами)
+     - [[http://e-maxx.ru/algo/inclusion_exclusion_principle][Принцип включений исключений(e-maxx)]]
+
+** Домашние задания(прошедшие, текущие дз. смотри в соответствующем занятию разделе)
  - [[https://github.com/bumshmyak/algocourse/wiki/%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B5%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-1][Домашнее задание 1(Работа с git)]]
  - [[https://github.com/bumshmyak/algocourse/wiki/%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B5%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-2%28%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B-%D0%A1++%29][Домашнее задание 2(основы С++)]]
 
