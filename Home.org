@@ -83,6 +83,19 @@
      - Генри Уоррен. Алгоритмические трюки для программистов(очень много про работу с битами)
      - [[http://e-maxx.ru/algo/inclusion_exclusion_principle][Принцип включений исключений(e-maxx)]]
 
+*** Занятие 9, 24 февраля
+   - Быстрое возведение в степень
+   - Наибольший общий делитель. Расширенный алгоритм Евклида
+   - Проверка чисел на простоту. Решето Эратосфена
+   - [[https://github.com/bumshmyak/algocourse/tree/master/9][Код примеров]]
+   - Задачи для семинара и ДЗ:
+     - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=252#1][Задачи A - D, P]]
+   - Дополнительные материалы:
+     - Кормен. Глава "Теоретико-числовые алгоритмы"
+     - [[http://www.stanford.edu/class/cs97si/][Стенфордский курс. Лекция и задание номер 2. Математика]]
+     - [[http://community.topcoder.com/tc?module=Static&d1=tutorials&d2=math_for_topcoders][Mathematics for TopCoders]]
+
+
 ** Домашние задания(прошедшие, текущие дз. смотри в соответствующем занятию разделе)
  - [[https://github.com/bumshmyak/algocourse/wiki/%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B5%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-1][Домашнее задание 1(Работа с git)]]
  - [[https://github.com/bumshmyak/algocourse/wiki/%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B5%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-2%28%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B-%D0%A1++%29][Домашнее задание 2(основы С++)]]
