@@ -94,6 +94,7 @@
      - Кормен. Глава "Теоретико-числовые алгоритмы"
      - [[http://www.stanford.edu/class/cs97si/][Стенфордский курс. Лекция и задание номер 2. Математика]]
      - [[http://community.topcoder.com/tc?module=Static&d1=tutorials&d2=math_for_topcoders][Mathematics for TopCoders]]
+     - [[http://codeforces.ru/problemset/tags/number%20theory][Теория чисел на codeforces]]
 
 
 ** Домашние задания(прошедшие, текущие дз. смотри в соответствующем занятию разделе)
