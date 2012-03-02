@@ -96,7 +96,7 @@
      - [[http://community.topcoder.com/tc?module=Static&d1=tutorials&d2=math_for_topcoders][Mathematics for TopCoders]]
      - [[http://codeforces.ru/problemset/tags/number%20theory][Теория чисел на codeforces]]
 
-*** Занятие 10, 24 февраля
+*** Занятие 10, 2 марта
    - Куча, основные операции, heapsort, k-ичные кучи, priority_queue
    - Система непересекающихся подмножеств(Disjoint set union), path compression
    - Бинарные деревья поиска(обзор), set, map
