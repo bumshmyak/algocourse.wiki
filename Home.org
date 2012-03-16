@@ -112,7 +112,6 @@
     - Динамическое программирование
     - Задачи для семинара:
       - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=649&chapterid=203][Мячик на лестнице]]
-      - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=654&chapterid=207][Длинная последовательность из 0 и 1]]
       - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=656&chapterid=206][Биномиальные коэффициенты]]
       - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=656&chapterid=2965][Черепашка]]
       - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=766][Наибольшая общая подпоследовательность]]
