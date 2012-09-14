@@ -34,7 +34,7 @@
   - deadline: после 9.00 24-го сентября задание не принимается
 
 *** Лекция 2(21 сентября)
- - [[http://algocourse.wikia.com/wiki/Pascal_vs_C%2B%2B][От Pascal к С++]](+кнопка разворота в 3-м столбце)
+ - От Pascal к С++
  - [[https://github.com/bumshmyak/algocourse/tree/master/3][Код примеров]]
  - Дополнительные материалы:
    - [[http://en.cppreference.com/w/cpp][справочник по С++]]
