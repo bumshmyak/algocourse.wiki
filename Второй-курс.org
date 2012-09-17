@@ -1,0 +1,8 @@
+** Программа курса
+
+*** Занятие 1(17 сентября)
+  - Лемма Бернсайда. Теорема Пойа
+  - Материалы:
+   - [[http://e-maxx.ru/algo/burnside_polya][Статья на e-maxx]]
+   - [[http://codeforces.ru/blog/entry/2705][Задачи на лемму Бернсайда]]
+   - [[http://petr-mitrichev.blogspot.com/2008/11/burnsides-lemma.html][Burnside's lemma]]
