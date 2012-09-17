@@ -6,3 +6,8 @@
    - [[http://e-maxx.ru/algo/burnside_polya][Статья на e-maxx]]
    - [[http://codeforces.ru/blog/entry/2705][Задачи на лемму Бернсайда]]
    - [[http://petr-mitrichev.blogspot.com/2008/11/burnsides-lemma.html][Burnside's lemma]]
+   - [[http://codeforces.ru/blog/entry/2705][Задачи на применение леммы]]
+
+*** Домашнее задание 1
+   - [[http://codeforces.com/problemset/problem/98/A][Помогите Василисе Премудрой]]
+   - [[http://community.topcoder.com/stat?c=problem_statement&pm=9975][TheBeutifulBoard(для просмотра нужна регистрация)]]
