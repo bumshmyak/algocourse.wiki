@@ -1,15 +1,10 @@
-* Задание по основам С++
-
-Необходимо написать на С++ и сдать в систему следующие задачи:
+*** Задание по основам С++
  - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=2296&chapterid=2940][МКАД]]
  - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=276&chapterid=262][Сдача]]
  - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=280&chapterid=1430][ГНЧЭ-1]]
  - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=248&chapterid=108][Палиндром]]
  - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=279&chapterid=328][Средний балл]]
+ - Дедлайн: 1 октября, 9.00
+ - На почту bumshmyak@yandex.ru нужно прислать исходные тексты решений и ваш логин на informatics.mccme.ru.
 
-Дедлайн: 25 ноября, 16.00
-
-
-На почту bumshmyak@yandex.ru нужно прислать исходные тексты решений и ваш логин на informatics.mccme.ru.
-Те, кто настроил github могут закоммитить решения туда и дать ссылку на свой репозиторий.
 
