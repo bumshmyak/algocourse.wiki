@@ -203,14 +203,24 @@ and or xor not
 
 |- valign="top"
 | битовые операции
-| shl shr and or xor not
-| << >> & | ^ ~ 
-
+|
+```pascal
+shl shr and or xor not
+```
+|
+```c++
+<< >> & | ^ ~ 
+```
 |- valign="top"
 | арифметические операции
-| + - * / div mod
-| + - * / %
-
+|
+```pascal
++ - * / div mod
+```
+|
+```c++
++ - * / %
+```
 |- valign="top"
 | if
 |
