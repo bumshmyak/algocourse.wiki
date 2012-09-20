@@ -623,4 +623,41 @@ insert(substring, s, where);
 s.insert(where, substring);
 ```
 
+|- valign="top"
+|
+Преобразование из строки в число
+| 
+```pascal
+uses sysutils;
+7 + StrToInt('12')
+73.9 + StrToFloat('.037')
+```
+|
+```c++
+#include <sstream>
+string str = '12';
+int n;
+std::stringstream ss;
+ss << str;
+ss >> n;
+```
+
+|- valign="top"
+|
+Преобразование из числа в строку
+| 
+```pascal
+uses sysutils;
+'value: ' + IntToStr(8)
+'value: ' + FloatToStr(3.14)
+```
+|
+```c++
+#include <sstream>
+int n = 12;
+string str;
+std::stringstream ss;
+ss << n;
+ss >> str;
+```
 |}
