@@ -1,0 +1,606 @@
+{| class="wikitable"
+|-
+! 
+! Pascal(1970, 1991)
+! C++(1983, 1998, 2011)
+
+|- valign="top"
+| 
+hello world <br />
+(pashello.pas, chello.cpp)
+|
+```pascal
+program hello;
+begin
+  writeln('Hello, Pascal World!');
+end.
+```
+|
+```c++
+#include <iostream>
+  
+int main() {
+  std::cout << "Hello, C++ World!" << std::endl;
+  return 0;
+}
+```
+
+|- valign="top"
+| компиляция и запуск
+|
+```bash
+$ fpc hello.pas
+$ ./hello
+```
+|
+```bash
+$ g++ -o hello hello.cpp
+$ ./hello
+```
+
+|- valign="top"
+| "начало и конец", составной оператор
+|
+```pascal
+begin
+...
+end
+```
+|
+```c++
+{
+...
+}
+```
+
+|- valign="top"
+| коментарии
+|
+```pascal
+// ваш любимый однострочный коментарий
+{*
+ваш любимый
+многострочный коментарий
+*}
+```
+|
+```c++
+// ваш любимый однострочный коментарий
+/*
+ваш любимый
+многострочный коментарий
+*/
+```
+|- valign="top"
+| подключение библиотек
+|
+```pascal
+uses crt, graph;
+```
+|
+```c++
+#include <iostream>
+#include <magic.h>
+```
+
+|- valign="top"
+|
+встроенные типы данных
+<br />(pastypes.pas, ctypes.cpp)
+|
+```pascal
+var
+b : boolean; 
+c : char;
+n : integer;
+m : longint;
+x : real;
+s : string;
+a : array[1..10] of integer;
+```
+|
+```c++
+#include <string>
+using std::string;
+...
+
+bool b;
+char c;
+int n;
+long long m;
+double x;
+string s;
+int a[10]; // a[0], ..., a[9]
+```
+
+|- valign="top"
+|
+оператор присваивания
+<br />(pastypes.pas, ctypes.cpp)
+|
+```pascal
+  b := true;
+  c := 'a';
+  n := 1000;
+  m := 1000000000;
+  x := 3.14;
+  s := 'mnogo bykv';
+  a[1] := 5;
+```
+|
+```c++
+  b = true;
+  c = 'a';
+  n = 1000;
+  m = 1000000000;
+  x = 3.14;
+  s = "mnogo bykv";
+  a[0] = 5;
+```
+
+|- valign="top"
+|
+вывод данных
+<br />(pastypes.pas, ctypes.cpp)
+|
+```pascal
+  writeln('b = ', b, #13, #10,
+          'c = ', c, #13, #10,
+          'n = ', n, #13, #10,
+          'm = ', m,  #13, #10,
+          'x = ', x,  #13, #10,
+          's = ', s,  #13, #10,
+          'a[1] = ', a[1]);
+```
+|
+```c++
+  cout << "b = " << b << endl
+       << "c = " << c << endl
+       << "n = " << n << endl
+       << "m = " << m << endl
+       << "x = " << x << endl
+       << "s = " << s << endl
+       << "a[0] = " << a[0] << endl;
+```
+
+|- valign="top"
+|
+ввод данных
+<br />(pasio.pas, cio.cpp)
+|
+```pascal
+  ...
+  readln(a, b);
+```
+|
+```c++
+  ...
+  int a, b;
+  cin >> a >> b;
+```
+
+|- valign="top"
+| операторы отношения
+|
+```pascal 
+= <> < > <= >=
+```
+|
+```c++
+== != < > <= >=
+```
+
+|- valign="top"
+| логические операции
+|
+```pascal 
+and or xor not
+```
+|
+```c++
+&& || !
+```
+
+|- valign="top"
+| битовые операции
+| shl shr and or xor not
+| << >> & | ^ ~ 
+
+|- valign="top"
+| арифметические операции
+| + - * / div mod
+| + - * / %
+
+|- valign="top"
+| if
+|
+```pascal
+if i > 0 then begin
+  signum := 1;
+end else if i = 0 then begin
+  signum := 0;
+end else begin
+  signum := -1;
+end;
+```
+|
+```c++
+if (i > 0) {
+  signum = 1;
+} else if (i == 0) {
+  signum = 0;
+} else {
+  signum = -1;
+}
+```
+
+|- valign="top"
+| while
+|
+```pascal
+i := 0;
+while i < 10 do
+begin
+  writeln(i);
+  Inc(i); // i := i + 1
+end
+```
+|
+```c++
+int i = 0;
+while (i < 10) {
+  cout << i << endl;
+  i++; // i = i + 1 
+}
+```
+
+|- valign="top"
+| for
+|
+```pascal
+for i := 0 to 9 do
+begin
+  writeln(i);
+end;
+```
+|
+```c++
+for (i = 0; i < 10; i++) {
+  cout << i << endl;
+}
+```
+
+|- valign="top"
+| константы
+| 
+```pascal
+const // специальный раздел
+  PI = 3.14159;
+```
+|
+```c++
+const double PI = 3.14159;
+#define ANSWER 42
+```
+
+|- valign="top"
+| пользовательские типы
+| 
+```pascal
+type
+  customer = record
+    id : integer;
+    name : string;
+  end;
+var
+ c : customer;
+begin
+  c.id = 1;
+  c.name = 'Dima';
+end.
+```
+|
+```c++
+struct Customer {
+  int id;
+  string name;
+};
+int main() {
+  Customer c;
+  c.id = 1;
+  c.name = "Dima";
+}
+```
+
+|- valign="top"
+|
+Функции
+<br />(pasfunc.pas, cfunc.cpp)
+| 
+```pascal
+function Max(a : integer; b : integer): integer;
+begin
+  if (a > b) then 
+    Max := a
+  else
+    Max := b;
+end;
+...
+// место вызова
+z := Max(x, y);
+```
+|
+```c++
+int Max(int a, int b) {
+  if (a > b) {
+    return a;
+  } else {
+    return b;
+  }
+}
+...
+// место вызова
+z := Max(x, y);
+```
+
+
+|- valign="top"
+| 
+процедуры
+<br />(pasproc.pas, cproc.cpp)
+| 
+```pascal
+procedure PrintSeparator(c : char; n : integer);
+var
+  i : integer;
+begin
+  for i := 1 to n do begin
+    write(c);
+  end;
+  writeln;
+end;
+...
+// место вызова
+PrintSeparator('#', 20);
+```
+|
+```c++
+void PrintSeparator(char c, int n) {
+  for (int i = 0; i < n; i++) {
+    cout << c;
+  }
+  cout << endl;
+}
+// место вызова
+PrintSeparator('#', 20);
+```
+
+|- valign="top"
+| 
+передача параметров по ссылке
+<br />(pasref.pas, cref.cpp)
+| 
+```pascal
+procedure Swap(var a : integer; var b : integer);
+var
+  c : integer;
+begin
+  c := a;
+  a := b;
+  b := c;
+end;
+```
+|
+```c++
+void Swap(int& a, int& b) {
+  int c;
+  c = a;
+  a = b;
+  b = c;
+}
+```
+
+|- valign="top"
+|
+передача своих типов
+<br />(pasreftypes.pas, creftypes.cpp)
+| 
+```pascal
+function Accept(var s : Student) : boolean;
+begin
+  if ((s.faculty = 'B') or (s.faculty = 'K'))
+     and (s.grade >= MIN_GRADE) then
+    Accept := true
+  else
+    Accept := false;
+end;
+```
+|
+```c++
+bool Accept(Student& s) {
+  if ((s.faculty == "B" || s.faculty == "K") 
+      && s.grade >= MIN_GRADE) {
+    return true;
+  } else {
+    return false;
+  }
+}
+```
+
+|- valign="top"
+|
+Массивы в качестве параметров
+<br />(pasreverse.pas, creverse.pas)
+| 
+```pascal
+type 
+  FixedArray = array[1..100] of integer;
+procedure Reverse(var a : FixedArray; n : integer);
+var
+  i : integer;
+begin
+  for i := 1 to n div 2 do
+    Swap(a[i], a[n - i + 1]);
+end;
+```
+|
+```c++
+void Reverse(int* a, int n) {
+  for (int i = 0; i < n / 2; i++) {
+    Swap(a[i], a[n - i - 1]);
+  }
+}
+```
+
+
+|- valign="top"
+|
+рекурсия
+<br />(pasrec.pas, crec.cpp)
+| 
+```pascal
+function f(n : integer) : integer;
+begin
+  if n = 0 then
+    f := 1
+  else
+    f := n * f(n - 1);
+end;
+```
+|
+```c++
+int f(int n) {
+  if (n == 0) {
+    return 1;
+  } else {
+    return n * f(n - 1);
+  }
+}
+```
+
+|- valign="top"
+|
+многомерные массивы
+<br />(pasmatrix.pas, cmatrix.cpp)
+| 
+```pascal
+const
+  N = 3;
+  M = 5;
+
+var
+ a : array[1..N, 1..M] of integer;
+ i, j : integer;
+
+begin
+  for i := 1 to N do
+    for j := 1 to M do
+      a[i,j] := i + j;
+end.
+```
+|
+```c++
+const int N = 3;
+const int M = 5;
+
+int main() {
+  int a[N][M];
+  for (int i = 0; i < N; i++) 
+    for (int j = 0; j < M; j++)
+      a[i][j] = i + j;
+  return 0;
+}
+```
+
+
+|- valign="top"
+| Считывание строки целиком
+| 
+```pascal
+readln(s);
+```
+|
+```c++
+getline(cin, s);
+```
+
+|- valign="top"
+| Считывание строки до пробела
+| 
+?
+|
+```c++
+cin >> s;
+```
+
+|- valign="top"
+| сравнение строк
+| лексикографическое(как в словаре)
+| лексикографическое(как в словаре)
+
+|- valign="top"
+| 
+Длина строки
+<br />(passtring.pas, cstring.cpp)
+| 
+```pascal
+length(s);
+```
+|
+```c++
+s.length();
+```
+
+|- valign="top"
+|
+Выделение подстроки
+<br />(passtring.pas, cstring.cpp)
+| 
+```pascal
+r := copy(s, from, count); 
+```
+|
+```c++
+r = s.substr(from, count);
+```
+
+|- valign="top"
+|
+Удаление подстроки
+<br />(passtring.pas, cstring.cpp)
+| 
+```pascal
+delete(s, from, count);
+```
+|
+```c++
+s.erase(from, count);
+```
+
+|- valign="top"
+|
+Поиск подстроки
+<br />(passtring.pas, cstring.cpp)
+| 
+```pascal
+r := pos(substring, s);
+```
+|
+```c++
+r = s.find(substring);
+```
+
+|- valign="top"
+|
+Вставка подстроки
+<br />(passtring.pas, cstring.cpp)
+| 
+```pascal
+insert(substring, s, where);
+```
+|
+```c++
+s.insert(where, substring);
+```
+
+|}
