@@ -39,6 +39,16 @@ $ ./hello
 ```
 
 |- valign="top"
+| среды программирования(IDE)
+|
+[http://pascalabc.net/ ABC Pascal]<br />
+[http://www.freepascal.org/ Free Pascal] 
+|
+[http://www.geany.org/ Geany]<br />
+[http://www.codeblocks.org/ CodeBlocks]<br />
+[http://go.microsoft.com/?linkid=9709957 Visual Studio C++ Express]
+
+|- valign="top"
 | "начало и конец", составной оператор
 |
 ```pascal
