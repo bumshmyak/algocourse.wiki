@@ -39,6 +39,7 @@
  - Дополнительные материалы:
    - [[http://en.cppreference.com/w/cpp][справочник по С++]]
    - [[http://hyperpolyglot.org/][Сравнение языков]]
+   - [[http://www.youtube.com/watch?v=QTvW5HSEZ7k][Инструкция по настройке Geany под Windows]]
 
 *** Домашнее задание 2
  - Задачи:
