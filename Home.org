@@ -48,6 +48,8 @@
    - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=280&chapterid=1430][ГНЧЭ-1]]
    - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=248&chapterid=108][Палиндром]]
    - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=279&chapterid=328][Средний балл]]
+   - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=268][НОД]]
+   - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=2550][Ханойские башни]]
  - Дедлайн: 1 октября, 9.00
  - На почту bumshmyak@yandex.ru нужно прислать исходные тексты решений и ваш логин на informatics.mccme.ru.
 
