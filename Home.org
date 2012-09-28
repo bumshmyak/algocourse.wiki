@@ -61,6 +61,7 @@
 *** Домашнее задание 3
     - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=207&chapterid=55][Стек]]
     - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=206&chapterid=51][Правильная скобочная последовательность]]
+    - [[http://codeforces.com/problemset/problem/196/A?locale=ru][Доп. задача(нужна регистрация)]]
     - Дедлайн: 8 октября, 9.00
     - На почту bumshmyak@yandex.ru нужно прислать исходные тексты решений и ваш логин на informatics.mccme.ru.
 
