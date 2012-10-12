@@ -69,9 +69,7 @@
   - Очередь. Реализация с указателями.
   - От C к C++, используем классы. Класс очереди.
   - Конструкторы и деструкторы
-  - Шаблоны и перегрузка операторов
-  - Динамическая память, new и delete
-  - [[http://cplusplus.com/reference/stl/vector/][std::vector]]
+  - Перегрузка операторов
   - [[https://github.com/bumshmyak/algocourse/tree/master/5][Код примеров]]
 
 *** Домашнее задание 4
@@ -80,6 +78,13 @@
   - [[http://codeforces.com/problemset/problem/230/A][Драконы]]
   - [[http://codeforces.com/problemset/problem/227/B][Эффективный подход]]
   - Дедлайн: 15 октября, 9.00
+
+*** Лекция 5(12 октября)
+  - Динамическая память, new и delete
+  - Шаблоны
+  - [[http://cplusplus.com/reference/stl/vector/][std::vector]]
+  - STL: контейнеры, алгоритмы, итераторы
+  - [[https://github.com/bumshmyak/algocourse/tree/master/5][Код примеров]]
 
 ** [[https://github.com/bumshmyak/algocourse/wiki/%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B][Ссылки]]
 
