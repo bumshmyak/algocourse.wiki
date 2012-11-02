@@ -95,6 +95,22 @@
   - Нужно сдать задачи: B, E, I, J
   - Дедлайн: 22 октября, 9.00
 
+
+*** Лекция 6(2 ноября)
+   - Анализ учетных стоимостей
+   - как устроен vector
+   - очередь по приоритетам(куча, сортировка с помощью кучи)
+   - Система непересекающихся подмножеств(Disjoint set union), path compression
+   - [[https://github.com/bumshmyak/algocourse/tree/master/10][Код примеров]]
+   - Дополнительные материалы:
+     - Кормен. Главы "Амортизационный анализ" и "Пирамидальная сортировка"
+     - [[http://www.stanford.edu/class/cs97si/][Стенфордский курс. Лекция и задание номер 3. Структуры данных]]
+
+*** Домашнее задание 6
+   - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=598&chapterid=754#1][Задачи A - C]]
+   - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=1089#1][Задача A]]
+   - Дедлайн: 12 ноября, 9.00
+
 ** [[https://github.com/bumshmyak/algocourse/wiki/%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B][Ссылки]]
 
 ** [[https://github.com/bumshmyak/algocourse/wiki/%D0%9E%D1%81%D0%B5%D0%BD%D1%8C-2011---%D0%92%D0%B5%D1%81%D0%BD%D0%B0-2012][Осень 2011 - Весна 2012. Программа курса]]
