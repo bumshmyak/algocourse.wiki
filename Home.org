@@ -166,6 +166,18 @@
    - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=766&chapterid=205][Наибольшая возрастающая подпоследовательность с восстановлением ответа]]
    - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=813&chapterid=3087][Банкомат]]
 
+*** Лекция 10
+  - Равноправные игры и игры с нулевой суммой
+  - Дополнительные материалы
+    - [[http://e-maxx.ru/algo/sprague_grundy][Про игры на e-maxx]]
+    - [[http://www.stanford.edu/class/cs97si/][Стенфордский курс. Лекция и задание номер 3. Комбинаторные игры]]
+    - [[http://olymp.mephi.ru/lectures/slides4.pdf][Тренировка 3. Слайды про игры]]
+    
+*** Домашнее задание 10
+   - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=298][Камни]]
+   - [[http://acm.timus.ru/problem.aspx?space=1&num=1465][Игра в пешки]]
+
+
 ** [[https://github.com/bumshmyak/algocourse/wiki/%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B][Ссылки]]
 
 ** [[https://github.com/bumshmyak/algocourse/wiki/%D0%9E%D1%81%D0%B5%D0%BD%D1%8C-2011---%D0%92%D0%B5%D1%81%D0%BD%D0%B0-2012][Осень 2011 - Весна 2012. Программа курса]]
