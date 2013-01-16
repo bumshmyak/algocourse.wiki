@@ -121,6 +121,7 @@
    - Декартовы деревья по явному ключу
    - Декартовы деревья по неявному ключу
    - [[https://github.com/bumshmyak/algocourse/blob/master/cpp_treap/treap.cpp][Пример Декартового дерева по явному ключу]]
+   - [[https://github.com/bumshmyak/algocourse/blob/master/cpp_rbtree/RBtree.cpp][Пример Красно-черного дерева]]
    - [[https://www.youtube.com/watch?v=ZfAdLwr29nM][Видеозапись лекции]]
    - Дополнительные материалы:
      - Кормен. Глава "Бинарные деревья поиска"
