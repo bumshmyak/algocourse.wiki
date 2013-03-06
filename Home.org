@@ -3,7 +3,7 @@
 * Тренировки
 
 *** 15 марта. Поиск в глубину и его приложения
-*Теория*:
+*Теория:*
 
 Кормен. Глава 22. Элементарные алгоритмы для работы с графами
 
@@ -16,7 +16,8 @@
 - Графы. элементарные алгоритмы
 - Графы. компоненты сильной связности, мосты и т.д. 
 
-Задачи:
+*Задачи:*
+
 - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=256][informics.mccme.ru]]
 - [[http://codeforces.com/gym/100083][2012-2013 Тренировка СПбГУ B #2 Поиск в глубину]]
 
@@ -31,7 +32,7 @@
 
 [[Теория и реализация поиска в ширину на e-maxx][http://e-maxx.ru/algo/bfs]]
 
-*Задачи*.
+*Задачи:*.
 Представления графов:
 - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=259&chapterid=175][Светофорчики]]
 - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=259&chapterid=177][Издевательство]]
