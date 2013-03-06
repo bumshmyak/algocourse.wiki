@@ -1,6 +1,40 @@
 Алгоритмы, олимпиады и все остальное
 
-*** 1 марта. 
+*** 6 марта. Базовый уровень. Представление графов. Поиск в ширину.
+*Теория*:
+
+Кормен. Глава 22. Элементарные алгоритмы для работы с графами
+
+Разделы:
+- Представление графов
+- Поиск в ширину
+
+[[Теория и реализация поиска в ширину на e-maxx][http://e-maxx.ru/algo/bfs]]
+
+*Задачи*.
+
+Представления графов:
+[[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=259&chapterid=175][Светофорчики]]
+[[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=259&chapterid=177][Издевательство]]
+[[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=359&chapterid=464][От матрицы к спискам]]
+[[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=359&chapterid=465][От списков к матрице]]
+[[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=359&chapterid=111539][Обрати меня!]]
+
+Поиск в ширину:
+[[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=255&chapterid=160][Путь]]
+[[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=255&chapterid=161][Один конь]]
+[[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=255&chapterid=2003][Цивилизация]]
+
+
+*** 6 марта. Продвинутый уровень.
+
+[[http://codeforces.com/gym/100010][2011-2012 Самарский Международный Аэрокосмический Лицей, тренировка №2, 24 сентября 2011]]
+[[http://codeforces.com/gym/100169][2012-2013 Waterloo Local Contest, 13 October, 2012]]
+[[http://codeforces.com/gym/100105][2012-2013 Цикл интернет-олимпиад. Вторая командная олимпиада (20 октября 2012). Базовый уровень.]]
+
+Чтобы ссылки работали правильно нужно залогиниться на codeforces.
+
+*** 1 марта. Задачи на разные темы
 
 *Codeforces*:
 [[http://codeforces.com/gym/100007][2011-2012 Самарский Международный Аэрокосмический Лицей, тренировка №1, 12 сентября 2011]]
