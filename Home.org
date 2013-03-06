@@ -32,7 +32,8 @@
 
 [[Теория и реализация поиска в ширину на e-maxx][http://e-maxx.ru/algo/bfs]]
 
-*Задачи:*.
+*Задачи:*
+
 Представления графов:
 - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=259&chapterid=175][Светофорчики]]
 - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=259&chapterid=177][Издевательство]]
