@@ -6,12 +6,12 @@
 [[http://codeforces.com/gym/100007][2011-2012 Самарский Международный Аэрокосмический Лицей, тренировка №1, 12 сентября 2011]]
 
 *Topcoder*:
-[[http://community.topcoder.com/stat?c=problem_statement&pm=10711][Apple world]]
-[[http://community.topcoder.com/stat?c=problem_statement&pm=10726][Bouncing balls]]
-[[http://community.topcoder.com/stat?c=problem_statement&pm=10589][AgeEncoding]]
-[[http://community.topcoder.com/stat?c=problem_statement&pm=5973][MooresLaw]]
-[[http://community.topcoder.com/stat?c=problem_statement&pm=10706][DoubleXor]]
-[[http://community.topcoder.com/stat?c=problem_statement&pm=10682][Inequalities]]
+- [[http://community.topcoder.com/stat?c=problem_statement&pm=10711][Apple world]]
+- [[http://community.topcoder.com/stat?c=problem_statement&pm=10726][Bouncing balls]]
+- [[http://community.topcoder.com/stat?c=problem_statement&pm=10589][AgeEncoding]]
+- [[http://community.topcoder.com/stat?c=problem_statement&pm=5973][MooresLaw]]
+- [[http://community.topcoder.com/stat?c=problem_statement&pm=10706][DoubleXor]]
+- [[http://community.topcoder.com/stat?c=problem_statement&pm=10682][Inequalities]]
 
 [[https://github.com/bumshmyak/algocourse/wiki/topcoder_howto][Как сдавать задачи на topcoder]]
 
