@@ -21,7 +21,8 @@
 - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=256][informics.mccme.ru]]
 - [[http://codeforces.com/gym/100083][2012-2013 Тренировка СПбГУ B #2 Поиск в глубину]]
 - [[http://codeforces.com/problemset/problem/267/B][Домино]]
-- [[http://acm.mipt.ru/judge/problems.pl?problem=098][http://acm.mipt.ru/judge/problems.pl?problem=098]]
+- [[http://acm.mipt.ru/judge/problems.pl?problem=098][Минимальное дополнение до сильносвязного графа]]
+- [[http://codeforces.com/problemset/problem/274/B][Нулевое дерево]]
 - [[http://codeforces.com/problemset/problem/62/D][Дом для червя]]
 
 *** 6 марта. Базовый уровень. Представление графов. Поиск в ширину.
