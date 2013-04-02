@@ -2,6 +2,29 @@
 
 * Тренировки
 
+*** 5 апреля. Кратчайшие пути в графах
+*Теория:*
+
+Кормен. Глава 24. Кратчайшие пути из одной вершины:
+  - Алгоритм Беллмана-Форда
+  - Алгоритм Дейкстры
+
+Кормен. Глава 25. Кратчайшие пути между всеми парами вершин:
+  - Алгоритм Флойда-Варшалла
+
+На сайте e-maxx.ru:
+- [[http://e-maxx.ru/algo/dijkstra][Дейкстра]]
+- [[http://e-maxx.ru/algo/dijkstra_sparse][Дейкстра для разряженных графов]]
+- [[http://e-maxx.ru/algo/ford_bellman][Форд-Беллман]]
+- [[http://e-maxx.ru/algo/floyd_warshall_algorithm][Флойд]]
+
+*Задачи:*
+
+- [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=193&chapterid=6][Дейкстра: восстановление пути]]
+- [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=218][Флойд]]
+- [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=260][Форд-Беллман]]
+- [[http://codeforces.com/gym/100166][Тренировка СПбГУ C #7. Кратчайшие расстояния в графах]]
+
 *** 29 марта. Контест на разные темы
 
 Продвинутый уровень:
