@@ -25,6 +25,7 @@
 - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=260][Форд-Беллман]]
 - [[http://codeforces.com/gym/100166][Тренировка СПбГУ C #7. Кратчайшие расстояния в графах]]
 - [[http://codeforces.com/problemset/problem/20/C][Алгоритм Дейкстры?]]
+- [[http://codeforces.com/problemset/problem/29/E][Ссора]]
 
 *** 29 марта. Контест на разные темы
 
