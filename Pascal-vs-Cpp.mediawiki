@@ -360,7 +360,7 @@ int Max(int a, int b) {
 }
 ...
 // место вызова
-z := Max(x, y);
+z = Max(x, y);
 ```
 
 
