@@ -18,7 +18,7 @@
 *** Домашнее задание
   - [[http://codeforces.ru/gym/100092][Тренировка для изучения основ языка C]]
   - Бинарный поиск:
-   - [[http://codeforces.ru/gym/100119][Задачи A, B codeforces]]
+   - [[http://codeforces.ru/gym/100119][codeforces (задачи A, B)]]
    - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=192#1][informatics]]
    - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=1966#1][informatics 2]]
   - Обращаю внимание, что для действительности ссылок необходима регистрация на соответствующих порталах. (например, раздел "Тренировки" codeforces работает только для зарегистрированных пользователей)
