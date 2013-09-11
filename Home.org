@@ -21,6 +21,11 @@
    - [[http://codeforces.ru/gym/100119][codeforces (задачи A, B)]]
    - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=192#1][informatics]]
    - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=1966#1][informatics 2]]
+  - Решето Эратосфена:
+   - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=252&chapterid=152#1][G]]
+   - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=252&chapterid=148#1][C]]
+   - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=252&chapterid=310#1][H]]
+   - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=252&chapterid=1455#1][N]]
   - Обращаю внимание, что для действительности ссылок необходима регистрация на соответствующих порталах. (например, раздел "Тренировки" codeforces работает только для зарегистрированных пользователей)
   - Если Вы не сумели решить все предложенные задачи, не расстраивайтесь, для полного изучения определенной темы необходимо немалое время.
   - Задавать вопросы и сообщать о проблемах можно по адресу bvm.sut@yandex.ru
