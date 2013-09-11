@@ -21,7 +21,7 @@
    - [[http://codeforces.ru/gym/100119][codeforces (задачи A, B)]]
    - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=192#1][informatics]]
    - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=1966#1][informatics 2]]
-  - Решето Эратосфена:
+  - Решето Эратосфена(informatics):
    - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=252&chapterid=152#1][G]]
    - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=252&chapterid=148#1][C]]
    - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=252&chapterid=310#1][H]]
