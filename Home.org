@@ -10,13 +10,20 @@
  - Материалы:
   - [[http://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC%D1%8B:_%D0%BF%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B8_%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7][Кормен - главы 1, 2, 3]]
   - [[http://algolist.manual.ru/search/bin_search.php][Бинарный поиск (статья на algolist)]]
+  - [[http://informatics.mccme.ru/moodle/file.php/3/binary-search.pdf][Бинарный поиск (статья Михаила Густокашина)]]
   - [[http://e-maxx.ru/algo/eratosthenes_sieve][Решето Эратосфена (статья на e-maxx)]]
   - [[http://gcu.googlecode.com/files/02Analysis.pdf][Слайды по анализу алгоритмов]]
   - [[https://github.com/bumshmyak/algocourse/wiki/Pascal-vs-Cpp][От Pascal к С++]]
 
-
 *** Домашнее задание
-  - задавать вопросы и сообщать о проблемах можно по адресу bvm.sut@yandex.ru
+  - [[http://codeforces.ru/gym/100092][Тренировка для изучения основ языка C]]
+  - Бинарный поиск:
+   - [[http://codeforces.ru/gym/100119][Задачи A, B codeforces]]
+   - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=192#1][informatics]]
+   - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=1966#1][informatics 2]]
+  - Обращаю внимание, что для действительности ссылок необходима регистрация на соответствующих порталах. (например, раздел "Тренировки" codeforces работает только для зарегистрированных пользователей)
+  - Если Вы не сумели решить все предложенные задачи, не расстраивайтесь, для полного изучения определенной темы необходимо немалое время.
+  - Задавать вопросы и сообщать о проблемах можно по адресу bvm.sut@yandex.ru
 
 ** [[https://github.com/bumshmyak/algocourse/wiki/%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B][Ссылки]]
 
