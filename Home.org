@@ -7,6 +7,7 @@
  - Обход в ширину.
  - Материалы:
    - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=256][Тренировка, задачи A, B, D, F]]
+   - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=255][Тренировка, задачи A]]
 
 *** Лекция 2(20 сентября)
  - Стек на массиве.
