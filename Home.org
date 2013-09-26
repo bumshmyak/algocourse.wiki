@@ -14,8 +14,8 @@
    - [[http://e-maxx.ru/algo/bfs][Обход в ширину (e-maxx)]]
 
 *** Домашнее задание:
-   - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=256][Тренировка, задачи A, B, D, F]]
-   - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=255][Тренировка, задачи A]]
+   - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=256][Тренировка по дфс, задачи A, B, D, F (informatics)]]
+   - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=255][Тренировка по бфс, задачи A (informatics)]]
 
 *** Лекция 2(20 сентября)
  - Стек на массиве.
