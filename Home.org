@@ -3,10 +3,15 @@
 *** Лекция 3(27 сентября)
  - Графы.
  - Способы представления графов. 
- - Обход в глубину.
- - Обход в ширину.
+ - Обход в глубину(dfs).
+ - Проверка графа на ацикличность и нахождение цикла.
+ - Поиск комонент связности.
+ - Обход в ширину(bfs).
  - Материалы:
-   - [[http://informatics.mccme.ru/moodle/mod/resource/view.php?id=1035][Обход в глубину]]
+   - [[http://e-maxx.ru/algo/dfs][Обход в глубину (e-maxx)]]
+   - [[http://e-maxx.ru/algo/finding_cycle][Проверка графа на ацикличность и нахождение цикла (e-maxx)]]
+   - [[http://e-maxx.ru/algo/connected_components][Поиск компонент связности (e-maxx)]]
+   - [[http://e-maxx.ru/algo/bfs][Обход в ширину (e-maxx)]]
 
 *** Домашнее задание:
    - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=256][Тренировка, задачи A, B, D, F]]
