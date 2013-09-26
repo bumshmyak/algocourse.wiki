@@ -16,7 +16,7 @@
 
 *** Домашнее задание:
    - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=256][Тренировка по дфс, задачи A, B, D, F (informatics)]]
-   - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=255][Тренировка по бфс, задачи A (informatics)]]
+   - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=255][Тренировка по бфс, задача A (informatics)]]
 
 *** Лекция 2(20 сентября)
  - Стек на массиве
