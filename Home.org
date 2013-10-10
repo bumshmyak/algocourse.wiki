@@ -7,6 +7,7 @@
  - Быстрая сортировка.
  - Бинарное возведение в степень.
  - Материалы:
+  - [[http://e-maxx.ru/algo/binary_pow][Бинарное возведение в степень (e-maxx)]]
 
 *** Домашнее задание
   - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=1129&chapterid=766#1][Бинарная сортировка, задачи А, B (informatics)]]
