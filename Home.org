@@ -15,9 +15,12 @@
   - [[http://e-maxx.ru/algo/binary_pow][Бинарное возведение в степень (e-maxx)]]
 
 *** Домашнее задание
-  - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=1129&chapterid=766#1][Быстрая сортировка, задачи А, B (informatics)]]
-  - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?chapterid=111741#1][Бинарное возведение в степень]]
-  - Нахождение n-го числа Фибоначчи по модулю p
+  - Базовый уровень
+   - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=1129&chapterid=766#1][Быстрая сортировка, задачи А, B (informatics)]]
+   - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?chapterid=111741#1][Бинарное возведение в степень]]
+  - Продвинутый уровень
+   - [[http://codeforces.ru/problemset/problem/316/B2][Одномерная динамика + дфс (codeforces)]]
+   - Нахождение n-го числа Фибоначчи по модулю p
 
 *** Лекция 3(27 сентября)
  - Графы. Основные определения
