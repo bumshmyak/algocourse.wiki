@@ -17,7 +17,7 @@
 *** Домашнее задание
   - Базовый уровень
    - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=1129&chapterid=766#1][Быстрая сортировка, задачи А, B (informatics)]]
-   - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?chapterid=111741#1][Бинарное возведение в степень]]
+   - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?chapterid=111741#1][Бинарное возведение в степень (informatics)]]
   - Продвинутый уровень
    - [[http://codeforces.ru/problemset/problem/316/B2][Одномерная динамика + дфс (codeforces)]]
    - [[http://codeforces.ru/problemset/problem/351/A][Математика + реализация (codeforces)]]
