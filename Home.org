@@ -22,7 +22,7 @@
    - [[http://codeforces.ru/problemset/problem/137/C][Сортировка + жадный алгоритм (codeforfces)]]
    - [[http://codeforces.ru/problemset/problem/316/B2][Одномерная динамика + дфс (codeforces)]]
    - [[http://codeforces.ru/problemset/problem/351/A][Математика + реализация (codeforces)]]
-   - Нахождение n-го числа Фибоначчи по модулю p ( n не более 10^18, p не более 10^9 )
+   - [[http://www.e-olimp.com/problems/4529][Бытрое нахождение последней цифры n-го числа Фибоначчи (e-olimp)]]
 
 *** Лекция 3(27 сентября)
  - Графы. Основные определения
