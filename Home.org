@@ -9,7 +9,7 @@
  - Указатели
  - Бинарное дерево поиска (БДП)
  - Материалы:
-   - [[http://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC%D1%8B:_%D0%BF%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B8_%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7][Быстрая сортировка. Кормен - глава 12]]
+   - [[http://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC%D1%8B:_%D0%BF%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B8_%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7][Бинарные деревья. Кормен - глава 12]]
    - [[http://informatics.mccme.ru/moodle/file.php/18/binary-trees.pdf][Михаил Густокашин. Бинарные деревья.]]
 
 *** Домашнее задание
