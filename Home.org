@@ -7,7 +7,8 @@
 
 *** Лекция 5(25 октября) 
  - Бинарное дерево поиска
- - Материалы:-[[http://informatics.mccme.ru/moodle/file.php/18/binary-trees.pdf][Михаил Густокашин. Бинарные деревья.]]
+ - Материалы:
+- [[http://informatics.mccme.ru/moodle/file.php/18/binary-trees.pdf][Михаил Густокашин. Бинарные деревья.]]
 
 *** Домашнее задание
  - реализовать своё БДП
