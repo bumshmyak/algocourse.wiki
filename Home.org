@@ -13,8 +13,10 @@
    - [[http://informatics.mccme.ru/moodle/file.php/18/binary-trees.pdf][Михаил Густокашин. Бинарные деревья.]]
 
 *** Домашнее задание
- - Реализовать своё БДП
- - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=599][Набор задач на БДП (informatics)]]
+ - Базовый уровень
+  - Реализовать своё БДП
+  - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=599][Набор задач на БДП (informatics)]]
+
 
 *** Лекция 4(11 октября) 
  - Быстрая сортировка
