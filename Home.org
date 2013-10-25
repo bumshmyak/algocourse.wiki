@@ -16,7 +16,11 @@
  - Базовый уровень
   - Реализовать своё БДП
   - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=599][Набор задач на БДП (informatics)]]
-
+ - Продвинутый уровень
+  - [[http://codeforces.ru/gym/100007][Отличные числа (codeforces)]]
+  - [[http://codeforces.ru/problemset/problem/174/B][Список файлов (codeforces)]]
+  - [[http://codeforces.ru/problemset/problem/340/D][Граф сортировки пузырьком (codeforces)]]
+  - [[http://codeforces.ru/problemset/problem/321/B][Ciel и дуэль (codeforces)]]
 
 *** Лекция 4(11 октября) 
  - Быстрая сортировка
