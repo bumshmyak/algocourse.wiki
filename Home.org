@@ -14,8 +14,8 @@
 
 *** Домашнее задание
   - Базовый уровень
-    - [http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=241&chapterid=1323#1][Реализация префикс-функции]]
-    - [http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=241&chapterid=1324#1][Реализация z-функции]]
+    - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=241&chapterid=1323#1][Реализация префикс-функции]]
+    - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=241&chapterid=1324#1][Реализация z-функции]]
     - [[http://codeforces.ru/gym/100181][Задача B]]
   - Продвинутый уровень
     - [[http://codeforces.ru/gym/100181][Задача D, H, G, I]]
