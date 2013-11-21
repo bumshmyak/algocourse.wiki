@@ -18,7 +18,7 @@
     - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=241&chapterid=1324#1][Реализация z-функции]]
     - [[http://codeforces.ru/gym/100181][Задача B]]
   - Продвинутый уровень
-    - [[http://codeforces.ru/gym/100181][Задача D, H, G, I]]
+    - [[http://codeforces.ru/gym/100181][Задачи D, H, G, I]]
 
 *** Лекция 5(25 октября) 
  - Указатели
