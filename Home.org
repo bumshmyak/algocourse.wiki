@@ -5,6 +5,23 @@
   - Если Вы не сумели решить все предложенные задачи, не расстраивайтесь, для полного изучения определенной темы необходимо немалое время
   - Задавать вопросы и сообщать о проблемах можно по адресу bvm.sut@yandex.ru
 
+*** Лекция 6(28 ноября)
+ - Основные понятия теории чисел.
+ - Алгоритм Евклида (нахождение НОД). Расширенный алгоритм Евклида.
+ - Функция Эйлера.
+ - Материалы:
+   - [[http://e-maxx.ru/algo/euclid_algorithm][Алгоритм Евклида]]
+   - [[http://e-maxx.ru/algo/extended_euclid_algorithm][Расширенный алгоритм Евклида]]
+   - [[http://e-maxx.ru/algo/euler_function][Функция Эйлера]
+
+*** Домашнее задание
+  - Базовый уровень
+    - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=4974&chapterid=154#1][Поиск НОД]]
+    - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=4975&chapterid=27#1][Поиск НОД #2]]
+    - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=4976&chapterid=1422#1][Поиск НОД более 2х чисел]]
+    - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=4978#1][Расширенный алгоритм Евклида]]
+    - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=252&chapterid=146#1][Набор простых задач]]
+
 *** Лекция 6(22 ноября)
  - Префикс-функция строки. Алгоритм Кнута-Морриса-Пратта (КМП)
  - Z-функция строки
