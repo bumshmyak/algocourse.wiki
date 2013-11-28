@@ -12,7 +12,7 @@
  - Материалы:
    - [[http://e-maxx.ru/algo/euclid_algorithm][Алгоритм Евклида]]
    - [[http://e-maxx.ru/algo/extended_euclid_algorithm][Расширенный алгоритм Евклида]]
-   - [[http://e-maxx.ru/algo/euler_function][Функция Эйлера]
+   - [[http://e-maxx.ru/algo/euler_function][Функция Эйлера]]
 
 *** Домашнее задание
   - Базовый уровень
