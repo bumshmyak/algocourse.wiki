@@ -21,6 +21,8 @@
     - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=4976&chapterid=1422#1][Поиск НОД более 2х чисел]]
     - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?id=4978#1][Расширенный алгоритм Евклида]]
     - [[http://informatics.mccme.ru/moodle/mod/statements/view3.php?id=252&chapterid=146#1][Набор простых задач]]
+  - Продвинутый уровень
+    - [[http://www.e-olimp.com/competitions/2997][Контест "Теория чисел" (e-olimp)]]
 
 *** Лекция 6(22 ноября)
  - Префикс-функция строки. Алгоритм Кнута-Морриса-Пратта (КМП)
