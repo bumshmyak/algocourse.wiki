@@ -12,6 +12,7 @@
  - [[http://codeforces.ru/problemset/tags/greedy/page/1?order=BY_SOLVED_DESC][Задачи с codeforces на данную тему]]
 
 *** Домашнее задание
+  - Базовый уровень
     - [[http://codeforces.ru/problemset/problem/349/A][202 Div2 A]]
     - [[http://codeforces.ru/problemset/problem/137/B][92 Div2 A]]
     - [[http://codeforces.ru/problemset/problem/270/B][165 Div2 B]]
