@@ -9,9 +9,15 @@
  - Жадные алгоритмы
  - Разбор простейших задач, решаемых с помощью жадности
  - Отличие задач на динамическое программирование от жадного алгоритма
+ - [[http://codeforces.ru/problemset/tags/greedy/page/1?order=BY_SOLVED_DESC][Задачи с codeforces на данную тему]]
 
 *** Домашнее задание
- - будет выложено чуть позже
+    - [[http://codeforces.ru/problemset/problem/349/A][202 Div2 A]]
+    - [[http://codeforces.ru/problemset/problem/137/B][92 Div2 A]]
+    - [[http://codeforces.ru/problemset/problem/270/B][165 Div2 B]]
+    - [[http://codeforces.ru/problemset/problem/349/B][202 Div2 B]]
+    - [[http://codeforces.ru/contest/146/problem/C][104 Div2 C]]
+
 
 *** Лекция 7(29 ноября)
  - Основные понятия теории чисел
