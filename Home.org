@@ -6,6 +6,15 @@
   - Если Вы не сумели решить все предложенные задачи, не расстраивайтесь, для полного изучения определенной темы необходимо немалое время
   - Задавать вопросы и сообщать о проблемах можно по адресу bvm.sut@yandex.ru
 
+*** Лекция 9(14 марта)
+ - Структура данных : [[http://informatics.mccme.ru/file.php/18/heap.pdf][Куча, приоритетная очередь]], [[http://informatics.mccme.ru/file.php/18/bin_heap_ig-091022.pdf][более подробный вариант]].
+ - [[http://informatics.mccme.ru/mod/resource/view.php?id=1036][Топологическая сортировка]].
+
+*** Домашнее задание
+ - Базовый уровень
+   - [[http://informatics.mccme.ru/mod/statements/view.php?id=1234][Informatics. Задачи на знание кучи.]]
+   - [[http://informatics.mccme.ru/mod/statements/view3.php?id=256&chapterid=166][Informatics. Задача C.]]
+
 *** Лекция 8(6 декабря)
  - Жадные алгоритмы
  - Разбор простейших задач, решаемых с помощью жадности
