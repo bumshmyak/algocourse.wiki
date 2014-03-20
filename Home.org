@@ -11,8 +11,9 @@
  - ...
 
 *** Домашнее задание
- - [[http://codeforces.ru/contest/401/problem/D][Codeforces. Роман и числа]]
- - [[http://codeforces.ru/problemset/problem/8/C][Codeforces. Нахождение порядка]]
+ - [[http://codeforces.ru/problemset/problem/114/B][Codeforces. "PFAST Inc"]]
+ - [[http://codeforces.ru/contest/401/problem/D][Codeforces. "Роман и числа"]]
+ - [[http://codeforces.ru/problemset/problem/8/C][Codeforces. "Нахождение порядка"]]
 
 *** Лекция 9(14 марта)
  - Структура данных : [[http://informatics.mccme.ru/file.php/18/heap.pdf][Куча, приоритетная очередь.]]
