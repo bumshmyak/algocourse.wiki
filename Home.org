@@ -11,10 +11,9 @@
  - Алгоритм Форда-Беллмана
 
 *** Домашнее задание
- -
- -
- -
- -
+ - [[http://informatics.mccme.ru/mod/statements/view.php?id=260][Форд-Беллман]]
+ - [[http://informatics.mccme.ru/mod/statements/view.php?id=193][Дейкстра 1]]
+ - [[http://informatics.mccme.ru/mod/statements/view.php?id=257][Дейкстра 2]]
 
 *** Тренирока 3(25 апреля)
  - Продолжительность: 2 часа
