@@ -7,8 +7,8 @@
   - Задавать вопросы и сообщать о проблемах можно по адресу bvm.sut@yandex.ru
 
 *** Лекция 11(15 мая)
- - Алгоритм Дейкстры
- - Алгоритм Форда-Беллмана
+ - [[http://e-maxx.ru/algo/dijkstra][Алгоритм Дейкстры]]
+ - [[http://e-maxx.ru/algo/ford_bellman][Алгоритм Форда-Беллмана]]
 
 *** Домашнее задание
  - [[http://informatics.mccme.ru/mod/statements/view.php?id=193][Дейкстра 1]]
