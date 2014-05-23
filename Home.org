@@ -8,6 +8,7 @@
 
 *** Лекция 13(23 мая)
  - Деревья, наименьший общий предок.
+ - [[http://e-maxx.ru/algo/lca_simpler][Метод двоичного подъёма]]
 
 *** Домашнее задание
  - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?chapterid=111796#1][Задача на реализацию LCA, сайт http://informatics.mccme.ru]]
