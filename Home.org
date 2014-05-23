@@ -10,6 +10,7 @@
  - Деревья, наименьший общий предок.
 
 *** Домашнее задание
+ - [[http://informatics.mccme.ru/moodle/mod/statements/view.php?chapterid=111796#1][Задача на реализацию LCA, сайт http://informatics.mccme.ru]]
  - [[http://codeforces.ru/gym/100091][Тренировка СПБГУ на codeforces.ru]]
 
 *** Лекция 11(15 мая), 12(16 мая)
