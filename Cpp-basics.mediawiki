@@ -312,12 +312,18 @@ cin >> s;
 ```
 
 |- valign="top"
+| 
+Длина строки
+<br />(passtring.pas, cstring.cpp)
 |
 ```c++
 s.length();
 ```
 
 |- valign="top"
+|
+Выделение подстроки
+<br />(passtring.pas, cstring.cpp)
 |
 ```c++
 r = s.substr(from, count);
@@ -336,7 +342,6 @@ s.erase(from, count);
 |
 Поиск подстроки
 <br />(passtring.pas, cstring.cpp)
-```
 |
 ```c++
 r = s.find(substring);
