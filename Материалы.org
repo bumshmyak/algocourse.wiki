@@ -30,6 +30,7 @@
 *** Хорошие курсы
  - [[http://www.youtube.com/watch?v=Ps8jOj7diA0&feature=channel_video_title][Stanford Programming Paradigms course]]
 *** References
+  - [[https://github.com/bumshmyak/algocourse/wiki/Cpp-basics][C++ basics]]
   - [[http://cplusplus.com/][C++ reference]]
 
 ** Olympiad specific
