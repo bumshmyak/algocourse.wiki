@@ -1,0 +1,379 @@
+{| class="wikitable"
+|-
+! 
+! C++(1983, 1998, 2011)
+
+|- valign="top"
+| 
+hello world <br />
+(pashello.pas, chello.cpp)
+|
+```c++
+#include <iostream>
+  
+int main() {
+  std::cout << "Hello, C++ World!" << std::endl;
+  return 0;
+}
+```
+
+|- valign="top"
+| компиляция и запуск
+|
+```bash
+$ g++ -o hello hello.cpp
+$ ./hello
+```
+
+|- valign="top"
+| среды программирования(IDE)
+|
+[http://www.geany.org/ Geany]<br />
+[http://www.codeblocks.org/ CodeBlocks]<br />
+[http://go.microsoft.com/?linkid=9709957 Visual Studio C++ Express]
+
+|- valign="top"
+| "начало и конец", составной оператор
+|
+```c++
+{
+...
+}
+```
+
+|- valign="top"
+| коментарии
+|
+```c++
+// ваш любимый однострочный коментарий
+/*
+ваш любимый
+многострочный коментарий
+*/
+```
+|- valign="top"
+| подключение библиотек
+|
+```c++
+#include <iostream>
+#include <magic.h>
+```
+
+|- valign="top"
+|
+встроенные типы данных
+<br />(pastypes.pas, ctypes.cpp)
+|
+```c++
+#include <string>
+using std::string;
+...
+
+bool b;
+char c;
+int n;
+long long m;
+double x;
+string s;
+int a[10]; // a[0], ..., a[9]
+```
+
+|- valign="top"
+|
+оператор присваивания
+<br />(pastypes.pas, ctypes.cpp)
+|
+```c++
+  b = true;
+  c = 'a';
+  n = 1000;
+  m = 1000000000;
+  x = 3.14;
+  s = "mnogo bykv";
+  a[0] = 5;
+```
+
+|- valign="top"
+|
+вывод данных
+<br />(pastypes.pas, ctypes.cpp)
+|
+```c++
+  cout << "b = " << b << endl
+       << "c = " << c << endl
+       << "n = " << n << endl
+       << "m = " << m << endl
+       << "x = " << x << endl
+       << "s = " << s << endl
+       << "a[0] = " << a[0] << endl;
+```
+
+|- valign="top"
+|
+ввод данных
+<br />(pasio.pas, cio.cpp)
+|
+```c++
+  ...
+  int a, b;
+  cin >> a >> b;
+```
+
+|- valign="top"
+| операторы отношения
+|
+```c++
+== != < > <= >=
+```
+
+|- valign="top"
+| логические операции
+|
+```c++
+&& || !
+```
+
+|- valign="top"
+| битовые операции
+|
+```c++
+<< >> & | ^ ~ 
+```
+|- valign="top"
+| арифметические операции
+|
+```c++
++ - * / %
+```
+|- valign="top"
+| if
+|
+```c++
+if (i > 0) {
+  signum = 1;
+} else if (i == 0) {
+  signum = 0;
+} else {
+  signum = -1;
+}
+```
+
+|- valign="top"
+| while
+|
+```c++
+int i = 0;
+while (i < 10) {
+  cout << i << endl;
+  i++; // i = i + 1 
+}
+```
+
+|- valign="top"
+| for
+|
+```c++
+for (i = 0; i < 10; i++) {
+  cout << i << endl;
+}
+```
+
+|- valign="top"
+| константы
+|
+```c++
+const double PI = 3.14159;
+#define ANSWER 42
+```
+
+|- valign="top"
+| пользовательские типы
+|
+```c++
+struct Customer {
+  int id;
+  string name;
+};
+int main() {
+  Customer c;
+  c.id = 1;
+  c.name = "Dima";
+}
+```
+
+|- valign="top"
+|
+Функции
+<br />(pasfunc.pas, cfunc.cpp)
+| 
+```c++
+int Max(int a, int b) {
+  if (a > b) {
+    return a;
+  } else {
+    return b;
+  }
+}
+...
+// место вызова
+z = Max(x, y);
+```
+
+|- valign="top"
+| 
+передача параметров по ссылке
+<br />(pasref.pas, cref.cpp)
+| 
+```c++
+void Swap(int& a, int& b) {
+  int c;
+  c = a;
+  a = b;
+  b = c;
+}
+```
+
+|- valign="top"
+|
+передача пользовательских типов типов
+<br />(pasreftypes.pas, creftypes.cpp)
+| 
+```c++
+bool Accept(Student& s) {
+  if ((s.faculty == "B" || s.faculty == "K") 
+      && s.grade >= MIN_GRADE) {
+    return true;
+  } else {
+    return false;
+  }
+}
+```
+
+|- valign="top"
+|
+Массивы в качестве параметров
+<br />(pasreverse.pas, creverse.pas)
+| 
+```c++
+void Reverse(int* a, int n) {
+  for (int i = 0; i < n / 2; i++) {
+    Swap(a[i], a[n - i - 1]);
+  }
+}
+```
+
+
+|- valign="top"
+|
+рекурсия
+<br />(pasrec.pas, crec.cpp)
+|
+```c++
+int f(int n) {
+  if (n == 0) {
+    return 1;
+  } else {
+    return n * f(n - 1);
+  }
+}
+```
+
+|- valign="top"
+|
+многомерные массивы
+<br />(pasmatrix.pas, cmatrix.cpp)
+|
+```c++
+const int N = 3;
+const int M = 5;
+
+int main() {
+  int a[N][M];
+  for (int i = 0; i < N; i++) 
+    for (int j = 0; j < M; j++)
+      a[i][j] = i + j;
+  return 0;
+}
+```
+
+
+|- valign="top"
+| Считывание строки целиком
+|
+```c++
+getline(cin, s);
+```
+
+|- valign="top"
+| Считывание строки до пробела
+|
+```c++
+cin >> s;
+```
+
+|- valign="top"
+|
+```c++
+s.length();
+```
+
+|- valign="top"
+|
+```c++
+r = s.substr(from, count);
+```
+
+|- valign="top"
+|
+Удаление подстроки
+<br />(passtring.pas, cstring.cpp)
+|
+```c++
+s.erase(from, count);
+```
+
+|- valign="top"
+|
+Поиск подстроки
+<br />(passtring.pas, cstring.cpp)
+```
+|
+```c++
+r = s.find(substring);
+```
+
+|- valign="top"
+|
+Вставка подстроки
+<br />(passtring.pas, cstring.cpp)
+|
+```c++
+s.insert(where, substring);
+```
+
+|- valign="top"
+|
+Преобразование из строки в число
+|
+```c++
+#include <sstream>
+string str = "12";
+int n;
+std::stringstream ss;
+ss << str;
+ss >> n;
+```
+
+|- valign="top"
+|
+Преобразование из числа в строку
+|
+```c++
+#include <sstream>
+int n = 12;
+string str;
+std::stringstream ss;
+ss << n;
+ss >> str;
+```
+|}
