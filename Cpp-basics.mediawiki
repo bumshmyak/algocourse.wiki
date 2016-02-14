@@ -1,7 +1,9 @@
+Exmples: https://github.com/bumshmyak/algocourse/tree/master/3
+
 {| class="wikitable"
 |-
 ! 
-! C++(1983, 1998, 2011)
+! C++
 
 |- valign="top"
 | 
