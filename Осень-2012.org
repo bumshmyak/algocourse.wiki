@@ -22,6 +22,7 @@
   - deadline: после 9.00 24-го сентября задание не принимается
 
 *** Лекция 2(21 сентября)
+ - [[https://github.com/bumshmyak/algocourse/wiki/Cpp-basics][Основы C++]]
  - [[https://github.com/bumshmyak/algocourse/wiki/Pascal-vs-Cpp][От Pascal к С++]]
  - [[https://github.com/bumshmyak/algocourse/tree/master/3][Код примеров]]
  - Дополнительные материалы:
